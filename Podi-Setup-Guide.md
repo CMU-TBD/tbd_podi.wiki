@@ -23,5 +23,7 @@ This is a setup guide on configuring and installing packages for running Podi. B
    ```
 1. Build the ROS workspace.
 
+Next step is to run the programs, please refer to this [guide](https://github.com/CMU-TBD/tbd_podi/wiki/Podi-Running-Guide).
+
 ## Troubleshooting:
 * If you want to check just the Aria component without all the ROS machinery, you can run you Aria drivers by running `cd /use/local/Aria/examples` and `./demo -robotPort "/dev/ttyUSB0"`. 
