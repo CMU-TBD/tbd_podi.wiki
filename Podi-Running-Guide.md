@@ -1,3 +1,5 @@
+Make sure you have setup all the software dependencies and settings. Refer to the [setup guide](https://github.com/CMU-TBD/tbd_podi/wiki/Podi-Setup-Guide).
+
 ## Physical Setup:
 1. The serial usb connector (blue) is plugged in.
 1. Handle ftdi usb connector is plugged in.
