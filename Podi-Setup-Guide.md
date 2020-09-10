@@ -2,6 +2,7 @@ This is a setup guide on configuring and installing packages for running Podi. B
 
 ## Required ROS Packages
 * ROSARIA: follow the instructions [here](http://wiki.ros.org/ROSARIA/Tutorials/How%20to%20use%20ROSARIA) to download the necessary packages and files. As the company is defunct, you need to download the ARIA source code from [other sources](https://github.com/reedhedges/AriaCoda). The code still works as of Ubuntu 20.04 (Worked with 18.04, 16.04).
+    * First build the program with `make` and then install it to system path with `sudo make install`.
 * Joy: This is the joystick component. You can install it by running `apt install ros-<distro>-joy`.
 
 
