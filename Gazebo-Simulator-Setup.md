@@ -4,7 +4,7 @@ This is the guide for Ubuntu 20.04 and ROS Noetic.
 1. Install ROS Noetic with the `desktop-full` setting. Make sure to run initialize rosdep before starting.
 1. Install the packages we need to build and run.
    ```Bash
-   sudo apt install python3-vcstool python3-catkin-tools python3-pygame
+   sudo apt install python3-vcstool python3-pygame python3-osrf-pycommon python3-catkin-tools
    ```
 1. Create a new ROS workspace and import all the ROS packages
    ```Bash
@@ -14,6 +14,7 @@ This is the guide for Ubuntu 20.04 and ROS Noetic.
    ```
 1. Install all dependencies through rosdep
    ```Bash
+   sudo apt install python3-rosdep
    rosdep update
    rosdep install --from-paths . --ignore-src
    ```
