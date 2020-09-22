@@ -16,7 +16,7 @@ This is the guide for Ubuntu 20.04 and ROS Noetic.
    ```Bash
    sudo apt install python3-rosdep
    rosdep update
-   rosdep install --from-paths . --ignore-src
+   rosdep install --from-paths . --ignore-src -r
    ```
    * because of a bug in `robot_state_publisher`, we use the melodic version of robot_state_publisher and rosdep would throw an error `Cannot locate rosdep definition for [orocos_kdl]`. This errror can be ignored.
 1. Install our own libraries.
