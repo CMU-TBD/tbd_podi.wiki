@@ -19,9 +19,9 @@ This is the guide for Ubuntu 20.04 and ROS Noetic.
    rosdep install --from-paths . --ignore-src -r
    ```
    * because of a bug in `robot_state_publisher`, we use the melodic version of robot_state_publisher and rosdep would throw an error `Cannot locate rosdep definition for [orocos_kdl]`. This errror can be ignored.
-1. Install our own libraries.
+1. Install python libraries.
    ```Bash
-   pip3 install alloylib
+   pip3 install alloylib empy catkin_pkg
    ```
 1. Now go back to the workspace's root directory and build the packages.
    ```Bash
