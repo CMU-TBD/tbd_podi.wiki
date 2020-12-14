@@ -21,7 +21,7 @@ This is the guide for Ubuntu 20.04 and ROS Noetic.
    ```
 1. Install python libraries.
    ```Bash
-   pip3 install alloylib empy catkin_pkg pyyaml rospkg pygame
+   pip3 install alloylib empy catkin_pkg pyyaml rospkg pygame opencv-python
    ```
 1. Now go back to the workspace's root directory and build the packages.
    ```Bash
