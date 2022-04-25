@@ -15,6 +15,7 @@ This is a setup guide on configuring and installing packages for running Podi. B
            * Address: `192.168.111.111`
            * Netmask: `255.255.255.255`
            * Gateway: `192.168.111.113`
+        * If the laser capture Podi's body, you can also configure the detection range in this file.
         * Podi's laser rangefinder should now be working! More info can be found at the following links:
            * http://robots.mobilerobots.com/wiki/How_ARIA_Connects_To_Lasers
            * http://robots.mobilerobots.com/wiki/ARIA_and_ARNL_Robot_Parameters
