@@ -40,3 +40,6 @@ This is the guide for Ubuntu 20.04 and ROS Noetic.
     1. You should see RViz loaded with the map.
     1. Select the `2D Nav Goal` on the top bar and pick any white location for the robot to drive to. The robot should now automatically navigate to that location.
 
+Addendum: if this doesn't work, try launching ROS Navigation before starting the modules up:
+1. Run `roslaunch tbd_podi_gazebo start_ros_nav.launch launch_rviz:=true`
+1. Run `roslaunch tbd_podi_gazebo modules.launch`
